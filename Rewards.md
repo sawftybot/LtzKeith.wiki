@@ -7,7 +7,7 @@ Rewards
 We offer the possibility to redeem trivia points with the following prices
 
 
-Reward | Description | Price 
+Reward Title Message| Description | Price 
 --- | --- | ---
 shiny mine| turns one of your pokémon shiny | 100.000
 shiny new| turns one of your pokémon shiny | 200.000
