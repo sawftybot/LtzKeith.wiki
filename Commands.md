@@ -19,7 +19,7 @@ Command | Function | Example
 Command | Function | Example 
 --- | --- | ---
 !dex_loc <pokémon> | Returns the game locations of the requested pokémon | !dex_loc horsea
-!dex_egg <pokémon> | Returns information on the hatching of the requested pokémon | !yt_search Spectre Alan Walker
+!dex_egg <pokémon> | Returns information on the hatching of the requested pokémon | !dex_egg horsea
 !dex_trivia rank| Returns your own rank| !dex_trivia rank
 !dex_trivia rank <username> | Returns the rank of the specified user| !dex_trivia rank LtzKeith
 !dex_trivia rank leaderboard | Returns the top 10 players| !dex_trivia leaderboard
