@@ -10,11 +10,10 @@ We offer the possibility to redeem trivia points with the following prices
 Reward Title Message| Description | Price 
 --- | --- | ---
 shiny mine| turns one of your pokémon shiny | 100.000
-shiny new| turns one of your pokémon shiny | 200.000
-legendary| turns one of your pokémon shiny | 400.000
-shiny legendary| turns one of your pokémon shiny | 500.000
-mythical| turns one of your pokémon shiny | 750.000
-shiny mythical| turns one of your pokémon shiny | 1.000.000
+shiny | you chose what shiny you want (normal pokemon) | 200.000
+legendary| you chose a legendary pokemon | 400.000
+shiny legendary| you chose a legendary pokemon (shiny) | 500.000
+mythical|you chose a mythical pokemon|1.000.000
 
 ----
 
