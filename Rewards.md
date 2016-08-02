@@ -24,3 +24,6 @@ How to redeem points
 
 Log an issue to this github repository and set the label of your post to trivia_trade : 
 
+![How_to_redeem_points](https://cloud.githubusercontent.com/assets/20788834/17325396/a425a3d8-58ab-11e6-96e2-72bd8dc0ebf5.png)
+
+Doing so, you will have reserved your action. A moderator will handle your reward as soon as possible and will contact you for handling the request ! :)
